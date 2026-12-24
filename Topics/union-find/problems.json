@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "union-find",
-    "name": "Union-Find"
+    "name": "Union-Find",
+    "tagId": "23"
   },
-  "updatedAt": "2026-09-26T15:05:07.573Z",
+  "updatedAt": "2026-12-24T21:33:26.536Z",
   "problems": [
     {
       "frontendId": "128",
@@ -82,7 +83,7 @@
           "filename": "0547-number-of-provinces.cpp",
           "path": "0547-number-of-provinces/0547-number-of-provinces.cpp",
           "sha": "a221e7fe5a1876bbdd8776a6a1e18531e7ccfb5d",
-          "lastSyncedAt": "2026-09-26T15:01:39.879Z"
+          "lastSyncedAt": "2026-12-24T21:33:26.536Z"
         }
       ]
     },
