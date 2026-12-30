@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-30T14:05:32.867Z",
+  "updatedAt": "2026-12-30T21:25:19.431Z",
   "problems": [
     {
       "frontendId": "100",
@@ -384,6 +384,26 @@
           "path": "0783-minimum-distance-between-bst-nodes/0783-minimum-distance-between-bst-nodes.cpp",
           "sha": "05af3f66dc92e3fa28e1777922640f5b9b67dc20",
           "lastSyncedAt": "2026-09-26T15:07:16.347Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "802",
+      "title": "Find Eventual Safe States",
+      "slug": "find-eventual-safe-states",
+      "problemName": "0802-find-eventual-safe-states",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+      "folderPath": "0802-find-eventual-safe-states/",
+      "readmePath": "0802-find-eventual-safe-states/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0802-find-eventual-safe-states.cpp",
+          "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.cpp",
+          "sha": "9160db1ebe64212b6960f58448013d21fbc3609a",
+          "lastSyncedAt": "2026-12-30T21:25:19.431Z"
         }
       ]
     },
