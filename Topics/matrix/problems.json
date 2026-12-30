@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-25T08:44:49.259Z",
+  "updatedAt": "2026-12-30T14:05:32.867Z",
   "problems": [
     {
       "frontendId": "37",
@@ -244,6 +244,26 @@
           "path": "0994-rotting-oranges/0994-rotting-oranges.cpp",
           "sha": "603c752eaf9a9ac1893fb4b6680531bb782768d5",
           "lastSyncedAt": "2026-09-26T15:00:30.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1020",
+      "title": "Number of Enclaves",
+      "slug": "number-of-enclaves",
+      "problemName": "1020-number-of-enclaves",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-enclaves/",
+      "folderPath": "1020-number-of-enclaves/",
+      "readmePath": "1020-number-of-enclaves/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1020-number-of-enclaves.cpp",
+          "path": "1020-number-of-enclaves/1020-number-of-enclaves.cpp",
+          "sha": "ed4ea41b649da1b4d80c06c3e61963d25e6507fc",
+          "lastSyncedAt": "2026-12-30T14:05:32.867Z"
         }
       ]
     },
