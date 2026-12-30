@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 300 | 139 | 138 | 23 |
+| 301 | 139 | 139 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 13 days | 150 |
+| 1 days | 13 days | 151 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-03 | 3 |
 | 2026-09-04 | 1 |
 | 2026-09-07 | 1 |
 | 2026-09-10 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-10-02 | 1 |
 | 2026-10-04 | 1 |
 | 2026-10-07 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 157 | 52% |
+| Array | 158 | 52% |
 | Hash Table | 63 | 21% |
 | Tree | 52 | 17% |
 | Binary Tree | 50 | 17% |
-| Depth-First Search | 45 | 15% |
+| Depth-First Search | 46 | 15% |
 | String | 45 | 15% |
 | Two Pointers | 44 | 15% |
 | Math | 36 | 12% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 157 |
+| [Array](Topics/array/) | 158 |
 | [Backtracking](Topics/backtracking/) | 18 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -62,13 +62,13 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 20 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 29 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 30 |
 | [Bubble Sort](Topics/bubble-sort/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 5 |
 | [Counting](Topics/counting/) | 16 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 45 |
+| [Depth-First Search](Topics/depth-first-search/) | 46 |
 | [Design](Topics/design/) | 3 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 1 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 3 |
 | [Math](Topics/math/) | 36 |
-| [Matrix](Topics/matrix/) | 17 |
+| [Matrix](Topics/matrix/) | 18 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
@@ -120,5 +120,5 @@ Contains topicwise list of solved problems.
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 52 |
 | [Two Pointers](Topics/two-pointers/) | 44 |
-| [Union-Find](Topics/union-find/) | 6 |
+| [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
