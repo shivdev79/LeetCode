@@ -2,10 +2,31 @@
   "version": 1,
   "topic": {
     "slug": "topological-sort",
-    "name": "Topological Sort"
+    "name": "Topological Sort",
+    "tagId": "26"
   },
-  "updatedAt": "2026-09-26T15:12:22.416Z",
+  "updatedAt": "2026-12-30T21:25:19.431Z",
   "problems": [
+    {
+      "frontendId": "802",
+      "title": "Find Eventual Safe States",
+      "slug": "find-eventual-safe-states",
+      "problemName": "0802-find-eventual-safe-states",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+      "folderPath": "0802-find-eventual-safe-states/",
+      "readmePath": "0802-find-eventual-safe-states/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0802-find-eventual-safe-states.cpp",
+          "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.cpp",
+          "sha": "9160db1ebe64212b6960f58448013d21fbc3609a",
+          "lastSyncedAt": "2026-12-30T21:25:19.431Z"
+        }
+      ]
+    },
     {
       "frontendId": "1916",
       "title": "Count Ways to Build Rooms in an Ant Colony",
